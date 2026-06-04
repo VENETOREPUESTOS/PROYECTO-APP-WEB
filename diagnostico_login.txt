@@ -1,0 +1,7 @@
+=== DIAGNOSTICO DE LOGIN FEDPAT (PLAYWRIGHT) ===
+URL cargada: https://online.fedpat.com.ar/Repuestos/
+Título: SELF - Sistema de Cotización de Repuestos/ Unidades Siniestradas
+Completando credenciales...
+Haciendo click en botón de login...
+URL después de login: https://online.fedpat.com.ar/Repuestos/jsf/controlEntregaRepuestos.jsf
+✓ Login exitoso y verificado.
